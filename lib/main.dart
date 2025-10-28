@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 
-// --- MAIN COLORS (Complementary & Cool Tones) ---
+
 // 1. Main Background Color (Deep Indigo)
 const Color _kBackground = Color(0xFF1A237E);
 // 2. Accent/On-Click Color (Soft Gold/Amber)
