@@ -1,16 +1,29 @@
-# new_flutter
+# Creative Login Hub: Build 2.0 🎨✨
 
-A new Flutter project.
+**Creative Login Hub** is a beautifully designed, mobile-first login and authentication screen built with Flutter. It showcases modern UI/UX principles, deep custom theming, and responsive layout management, perfect for creative or professional mobile applications.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## 🌟 Key Features
 
-A few resources to get you started if this is your first Flutter project:
+* **Custom Theming:** Uses a complementary cool/warm color palette (Deep Indigo and Soft Gold) for a distinct, high-contrast look.
+* **Responsive Layout:** The design is contained and **centered** to provide an optimal, mobile-like experience on any screen size (desktop, tablet, or phone) by capping the maximum width.
+* **Modern Form Design:** Features a clean, elevated container card for the form inputs, utilizing customized `InputDecorationTheme`.
+* **Bi-directional Button Design:** Demonstrates the use of both `ElevatedButton` (primary action) and `OutlinedButton` (secondary action) side-by-side.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+---
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 🛠️ Project Setup
+This project requires **Flutter 3.x** or later.
+
+1. Clone the repository
+```bash
+git clone <https://github.com/Affy247/flutter-1.0.git>
+cd new_flutter
+
+2. Install Dependencies
+No external packages are used in this specific login screen.Bashflutter pub get
+3. Run the App
+You can run the app on any device or emulator. The layout is optimized for mobile portrait view but is correctly constrained for web/desktop.Bashflutter run
+# Or to run in a browser for the Web version:
+# flutter run -d chrome
